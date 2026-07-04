@@ -1,0 +1,8 @@
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+
+title: 控制结构：从 goto 到代数效应 (中译版)
+description: Xavier Leroy — Collège de France 2023-2024, Structures de contrôle: de goto aux effets algébriques
+theme: jekyll-theme-cayman
