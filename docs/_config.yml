@@ -4,5 +4,5 @@ kramdown:
   math_engine: mathjax
 
 title: 控制结构：从 goto 到代数效应 (中译版)
-description: Xavier Leroy — Collège de France 2023-2024, Structures de contrôle: de goto aux effets algébriques
+description: "Xavier Leroy — College de France 2023-2024, Structures de controle: de goto aux effets algebriques"
 theme: jekyll-theme-cayman
